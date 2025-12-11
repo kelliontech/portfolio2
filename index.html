@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moses Kelly — Web Developer</title>
+  <meta name="description" content="Portfolio of Moses Kelly — Web Developer: front-end, full-stack, React, Node.js." />
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#">Moses Kelly</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>Hi — I'm Moses Kelly</h1>
+        <p class="lead">I build accessible, performant web apps. Front-end engineering, React, TypeScript, and Node.js.</p>
+        <p>
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn outline" href="kelliontechnologies@gmail.com">Email Me</a>
+        </p>
+      </div>
+      <div class="hero-right">
+        <div class="card profile-card">
+          <img src="C:\Users\HP Laptop 15\Desktop\Portfolio\moses-kelly-portfolio\HTML Closing Tag Icon _ Wallpaper For Android and iPhone.jpg" alt="Moses Kelly" />
+          <p><strong>Moses Kelly</strong><br>Web Developer</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About</h2>
+      <p>I’m a web developer focused on building delightful, accessible user experiences. I enjoy turning complex problems into simple, beautiful, and intuitive interfaces.</p>
+      <p>Currently available for freelance and full-time roles.</p>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h2>Selected Projects</h2>
+      <div id="projects-grid" class="grid">
+        <!-- Projects loaded by JS -->
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h2>Skills</h2>
+      <ul class="chips">
+        <li>HTML & CSS</li>
+        <li>JavaScript / TypeScript</li>
+        <li>React & Next.js</li>
+        <li>Node.js & Express</li>
+        <li>REST / GraphQL</li>
+        <li>Testing (Jest, Playwright)</li>
+        <li>Accessibility (a11y)</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>If you'd like to work together, email me at <a href="mailto:moses.kelly@example.com">kelliontechnologies@gmail.com</a> or use the form below.</p>
+      <form id="contact-form" action="https://formspree.io/f/mock" method="POST">
+        <label>
+          <span>Name</span>
+          <input name="name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input name="email" type="email" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn primary">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Moses Kelly — Web Developer</p>
+      <p class="muted">Built with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
